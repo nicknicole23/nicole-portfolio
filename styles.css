@@ -59,7 +59,7 @@ body {
 }
 .skills-container {
   display: flex;
-  align-items: center; /* vertically center image with skills */
+  align-items: flex-starts; /* vertically center image with skills */
   gap: 2rem; /* space between skills and image */
   flex-wrap: wrap; /* allows wrapping on small screens */
 }
